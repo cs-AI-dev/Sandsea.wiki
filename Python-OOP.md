@@ -15,7 +15,8 @@ from sandsea import sandsong
 from sandsea import engine
 from sandsea import ctx
 ```  
-Alternatively, if you really want your code to be compact: ```py
+Alternatively, if you really want your code to be compact: 
+```py
 import sandsea
 from sandsea.objects import *
 from sandsea.examples import *
