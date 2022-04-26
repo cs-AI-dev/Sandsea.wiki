@@ -13,6 +13,16 @@ from sandsea import examples
 from sandsea import sandsea
 from sandsea import sandsong
 from sandsea import engine
+from sandsea import ctx
+```
+Alternatively, if you really want your code to be compact: ```py
+import sandsea
+from sandsea.objects import *
+from sandsea.examples import *
+from sandsea.sandsea import *
+from sandsea.sandsong import *
+from sandsea.engine import *
+from sandsea.ctx import *
 ```
 Now, we'll go over each of these sub-packages in-depth.  
 ## sandsea.objects
