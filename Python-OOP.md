@@ -14,7 +14,7 @@ from sandsea import sandsea
 from sandsea import sandsong
 from sandsea import engine
 from sandsea import ctx
-```
+```  
 Alternatively, if you really want your code to be compact: ```py
 import sandsea
 from sandsea.objects import *
@@ -23,7 +23,7 @@ from sandsea.sandsea import *
 from sandsea.sandsong import *
 from sandsea.engine import *
 from sandsea.ctx import *
-```
+```  
 Now, we'll go over each of these sub-packages in-depth.  
 ## sandsea.objects
 `sandsea.objects` contains most of the valuable classes that you'll need to use Sandsea. These objects mostly include *physics objects*, to say, programmatic representations of 3-dimensional objects that all work together and can represent a realistic physics system. The objects come in three different *orders*: the first-order objects are used to build the second-order objects, which are used to build the third-order objects, which can represent real 3D objects.
